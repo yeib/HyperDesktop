@@ -42,7 +42,7 @@ Why buy dozens of expensive subscriptions when you can have everything natively 
 *   🎹 **Boxic:** An interactive music suite (mini sampler, interactive MIDI player, vocoder, and tools for musicians).
 *   🌿 **Ramify:** A powerful visual diagrammer for mind maps, flowcharts, and timelines *(slated for HyperDesktop v1.1)*.
 *   ⚙️ **Zaraz Studio:** A 100% No-Code game creator for Grand Strategy and Tactical RPGs *(slated for HyperDesktop v1.1)*.
-*   🎵 **PowerPlayer & 🎙️ VLT (VoiceLiveTranslate):** Dedicated media player and real-time offline app audio interpreter built exclusively for the HyperDesktop suite.
+*   🎵 **HyperPlayer & 🎙️ VLT (VoiceLiveTranslate):** Dedicated media player and real-time offline app audio interpreter built exclusively for the HyperDesktop suite.
 
 ## 🎁 The "Forever Growing" Promise (No Additional Cost)
 
@@ -57,7 +57,7 @@ We're building this in public, in phases — real progress, not inflated timelin
 
 - **Phase 1 — Standalone Ecosystem (Completed):** All core apps published independently on the Microsoft Store, backed by shared native Rust crates.
 - **Phase 2 — Near-Term Releases:** **Cronis** and **Boxic** wrap up their standalone Windows releases before joining the suite.
-- **Phase 3 — HyperDesktop v1.0:** The full modular desktop experience with **Multi-Identity profiles** (Windows Hello), App Manager, Content Packs, **PowerPlayer**, and **VLT**.
+- **Phase 3 — HyperDesktop v1.0:** The full modular desktop experience with **Multi-Identity profiles** (Windows Hello), App Manager, Content Packs, **HyperPlayer**, and **VLT**.
 - **Phase 4 — HyperDesktop v1.1 & Beyond:** Integration of **Ramify** and **Zaraz Studio** to complete the ultimate offline creative and productivity workspace.
 
 ## 🛡️ Why Choose HyperDesktop?
