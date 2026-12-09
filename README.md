@@ -33,7 +33,6 @@ Why buy dozens of expensive subscriptions when you can have everything natively 
 *   🌊 **Ambiencer:** Breathe life into your screen with ambient soundscapes, procedural brown noise, and desktop widgets.
 *   💬 **NeoTalker:** Give your PC a voice with ultra-lightweight offline TTS (SVOX Pico + ONNX neural voices).
 *   ❄️ **SubSero:** Offline AI subtitle synchronization (VAD), neural translation, and GPU-accelerated Whisper transcription.
-*   🖋️ **Segno PDF:** Fast, lightweight PDF signer and form filler *(Free & Open Source, on Microsoft Store & GitHub)*.
 *   🎛️ **ConTroll:** A beautiful, 100% private personal finance, contracts, and budget manager.
 *   🧠 **Trivioku:** An offline MegaSuite with 42 minigames across Trivia, Words, Logic, Cards, Board, and Arcade.
 *   🧞 **GenieJinn:** Local-first multimodal AI studio (Chat, Vision, RAG, Voice, Image, Music, and Video) with optional BYOK.
