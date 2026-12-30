@@ -34,15 +34,19 @@ Why buy dozens of expensive subscriptions when you can have everything natively 
 *   💬 **NeoTalker:** Give your PC a voice with ultra-lightweight offline TTS (SVOX Pico + ONNX neural voices).
 *   ❄️ **SubSero:** Offline AI subtitle synchronization (VAD), neural translation, and GPU-accelerated Whisper transcription.
 *   🎛️ **ConTroll:** A beautiful, 100% private personal finance, contracts, and budget manager.
-*   🧠 **Trivioku:** An offline MegaSuite with 42 minigames across Trivia, Words, Logic, Cards, Board, and Arcade.
-*   🧞 **GenieJinn:** Local-first multimodal AI studio (Chat, Vision, RAG, Voice, Image, Music, and Video) with optional BYOK.
+*   ⏳ **Cronis:** A secure journaling vault, emotional log, and Kanban organizer for your daily life.
+*   🧠 **Trivioku:** An offline MegaSuite with 70+ minigames — classics, originals, and reimagined favorites — across Trivia, Words, Logic, Cards, Board, and Arcade.
+*   🧞 **GenieJinn:** Local-first multimodal AI studio (Chat, Vision, RAG, Voice, Image, Music, Video, and local API + MCP) with optional BYOK.
+
+### 🟣 Built-in suite modules (Ready — Internal, not standalone)
+*   🎵 **HyperPlayer:** Dedicated media player integrated as an internal module in both **HyperFolder** and **HyperDesktop** (independent window inside the desktop shell).
+*   🎙️ **VLT (VoiceLiveTranslate):** Real-time offline per-app audio interpreter built as an internal **HyperFolder** mini-app exclusively for **HyperDesktop**.
 
 ### 🟠 In active development & upcoming modules
-*   ⏳ **Cronis:** A secure journaling vault, emotional log, and Kanban organizer for your daily life.
 *   🎹 **Boxic:** An interactive music suite (mini sampler, interactive MIDI player, vocoder, and tools for musicians).
+*   🤖 **AI Assistant Pet:** An embedded desktop companion powered by **GenieJinn** with per-app Knowledge Packs *(included free inside HyperDesktop, HyperFolder, and GenieJinn)*.
 *   🌿 **Ramify:** A powerful visual diagrammer for mind maps, flowcharts, and timelines *(slated for HyperDesktop v1.1)*.
-*   ⚙️ **Zaraz Studio:** A 100% No-Code game creator for Grand Strategy and Tactical RPGs *(slated for HyperDesktop v1.1)*.
-*   🎵 **HyperPlayer & 🎙️ VLT (VoiceLiveTranslate):** Dedicated media player and real-time offline app audio interpreter built exclusively for the HyperDesktop suite.
+*   ⚙️ **Zaraz Studio:** A 100% No-Code game creator for Grand Strategy and Tactical RPGs, with `.zpack` cartridge export for **Trivioku** *(slated for HyperDesktop v1.1)*.
 
 ## 🎁 The "Forever Growing" Promise (No Additional Cost)
 
@@ -55,10 +59,10 @@ One environment. Every tool we make. Forever.
 
 We're building this in public, in phases — real progress, not inflated timelines:
 
-- **Phase 1 — Standalone Ecosystem (Completed):** All core apps published independently on the Microsoft Store, backed by shared native Rust crates.
-- **Phase 2 — Near-Term Releases:** **Cronis** and **Boxic** wrap up their standalone Windows releases before joining the suite.
-- **Phase 3 — HyperDesktop v1.0:** The full modular desktop experience with **Multi-Identity profiles** (Windows Hello), App Manager, Content Packs, **HyperPlayer**, and **VLT**.
-- **Phase 4 — HyperDesktop v1.1 & Beyond:** Integration of **Ramify** and **Zaraz Studio** to complete the ultimate offline creative and productivity workspace.
+- **Phase 1 — Standalone Ecosystem (Completed):** All core apps — including **Cronis** — published independently on the Microsoft Store, backed by shared native Rust crates.
+- **Phase 2 — Near-Term Releases:** **Boxic v1.0** wraps up its standalone Windows release, followed by **GenieJinn v1.3** (Agent mode *"Ask & I'll do it"* and the engine powering the embedded AI Assistant Pet).
+- **Phase 3 — HyperDesktop v1.0:** The full modular desktop experience with **Multi-Identity profiles** (Windows Hello), App Manager, Content Packs, built-in **HyperPlayer** and **VLT**, and the embedded **AI Assistant Pet**.
+- **Phase 4 — HyperDesktop v1.1 & Beyond:** Integration of **Ramify** and **Zaraz Studio** (with `.zpack` cartridge support for **Trivioku**) to complete the ultimate offline creative and productivity workspace.
 
 ## 🛡️ Why Choose HyperDesktop?
 
