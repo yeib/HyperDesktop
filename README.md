@@ -57,12 +57,10 @@ One environment. Every tool we make. Forever.
 
 ## 🗺️ The Road Ahead
 
-We're building this in public, in phases — real progress, not inflated timelines:
+We're building the ecosystem step by step — real progress rather than rigid timelines. Here's what's coming up next:
 
-- **Phase 1 — Standalone Ecosystem (Completed):** All core apps — including **Cronis** — published independently on the Microsoft Store, backed by shared native Rust crates.
-- **Phase 2 — Near-Term Releases:** **Boxic v1.0** wraps up its standalone Windows release, followed by **GenieJinn v1.3** (Agent mode *"Ask & I'll do it"* and the engine powering the embedded AI Assistant Pet).
-- **Phase 3 — HyperDesktop v1.0:** The full modular desktop experience with **Multi-Identity profiles** (Windows Hello), App Manager, Content Packs, built-in **HyperPlayer** and **VLT**, and the embedded **AI Assistant Pet**.
-- **Phase 4 — HyperDesktop v1.1 & Beyond:** Integration of **Ramify** and **Zaraz Studio** (with `.zpack` cartridge support for **Trivioku**) to complete the ultimate offline creative and productivity workspace.
+- **Up Next:** **Boxic v1.0**, **GenieJinn v1.3**, **Trivioku v1.2**, and **HyperDesktop v1.0**.
+- **Further Ahead:** **Ramify**, joining the suite in **HyperDesktop v1.1** — plus new tools as the ecosystem keeps growing.
 
 ## 🛡️ Why Choose HyperDesktop?
 
